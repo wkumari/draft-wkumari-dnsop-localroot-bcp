@@ -1,31 +1,19 @@
-<!-- regenerate: on (set to off if you edit this file) -->
+<!-- regenerate: off (set to off if you edit this file) -->
 
 # Making LocalRoot a Best Current Practice
 
-This is the working area for the individual Internet-Draft, "Making LocalRoot a Best Current Practice".
+This document, [draft-wkumari-dnsop-localroot-bcp - "Populating resolvers with
+the root
+zone"](https://datatracker.ietf.org/doc/draft-wkumari-dnsop-localroot-bcp/), has
+been adopted the the DNSOP Working Group, and is now [draft-ietf-dnsop-localroot - "Populating resolvers with the root
+zone"](https://datatracker.ietf.org/doc/draft-ietf-dnsop-localroot/).
 
-* [Editor's Copy](https://wkumari.github.io/draft-wkumari-dnsop-localroot-bcp/#go.draft-wkumari-dnsop-localroot-bcp.html)
-* [Datatracker Page](https://datatracker.ietf.org/doc/draft-wkumari-dnsop-localroot-bcp)
-* [Individual Draft](https://datatracker.ietf.org/doc/html/draft-wkumari-dnsop-localroot-bcp)
-* [Compare Editor's Copy to Individual Draft](https://wkumari.github.io/draft-wkumari-dnsop-localroot-bcp/#go.draft-wkumari-dnsop-localroot-bcp.diff)
-
+As such, the repo has been moved to the DNSOP repo:
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)
 
 ## Contributing
 
-See the
-[guidelines for contributions](https://github.com/wkumari/draft-wkumari-dnsop-localroot-bcp/blob/main/CONTRIBUTING.md).
+Please don't contribute to this repo any more - go to the DNSOP one instead!
 
-The contributing file also has tips on how to make contributions, if you
-don't already know how to do that.
-
-## Command Line Usage
-
-Formatted text and HTML versions of the draft can be built using `make`.
-
-```sh
-$ make
-```
-
-Command line usage requires that you have the necessary software installed.  See
-[the instructions](https://github.com/martinthomson/i-d-template/blob/main/doc/SETUP.md).
-
+See the [guidelines for
+contributions](https://github.com/wkumari/draft-wkumari-dnsop-localroot-bcp/blob/main/CONTRIBUTING.md).

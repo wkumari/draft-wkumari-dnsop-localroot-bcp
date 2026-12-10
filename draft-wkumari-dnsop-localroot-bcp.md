@@ -126,6 +126,9 @@ informative:
 
 --- abstract
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 DNS recursive resolver operators need to provide the best service
 possible for their users, which includes providing an operationally
 robust and privacy protecting service.  Challenges to these deployment
@@ -149,6 +152,9 @@ is intended to be removed before publication. }
 
 # Introduction
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 DNS recursive resolvers have to provide responses to all queries from
 their clients, even those for domain names that do not exist.  For
 each queried name that is within a top-level domain (TLD) that is not
@@ -163,6 +169,9 @@ implications related to the eavesdropping of these queries as they are
 being transmitted to the DNS root servers.
 
 ## Local Caching of Root Server Data {#goals}
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 Caching the IANA root zone data locally, commonly referred to as
 running a "LocalRoot" instance, provides a method for the operator of
@@ -204,6 +213,9 @@ This document obsoletes {{RFC8806}}.
 
 ## Terminology used in this document
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 Readers are expected to be familiar with the terminology defined in
 {{RFC8499}}.  In addition, the following terminology will be used in
 this document:
@@ -234,6 +246,9 @@ this document:
 
 # Components of a LocalRoot enabled resolver {#functionality}
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 To implement the goals described in {{goals}} and meet the
 requirements described in {{requirements}}, a LocalRoot enabled
 resolver will need to perform three fundamental tasks:
@@ -251,6 +266,9 @@ DNS requests to the RSS.
 Each of these tasks are described in greater detail in the subsections below.
 
 ## Identifying locations from where IANA root zone data can be obtained {#root-zone-sources}
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 For a LocalRoot enabled resolver to serve up to date data, an
 implementation must be able to fetch the contents of the entire IANA
@@ -276,6 +294,9 @@ ways, including, but not limited to:
 
 
 ## Downloading and refreshing IANA root zone data {#protocol-steps}
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 Once a list of available publication points of IANA root zone data
 is configured or obtained, a LocalRoot implementation MAY
@@ -346,6 +367,9 @@ requests with a SERVFAIL response code.
 
 ## Integrating and serving the IANA root zone data during resolution {#integrating-root-zone-data}
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 Any mechanism a LocalRoot implementation uses to integrate the IANA
 root zone data obtained in {{protocol-steps}} to perform DNS resolution
 tasks is sufficient if it is virtually indistinguishable to the DNS
@@ -353,6 +377,9 @@ resolver's clients.  Three example implementation strategies are included
 below.
 
 ### Pre-caching the IANA root zone data
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 Once the IANA root zone data has been collected and verified as complete
 and correct ({{protocol-steps}}), a resolver MAY simply update its
@@ -362,6 +389,9 @@ that such implementations also perform aggressive DNSSEC caching
 Root Server System.
 
 ### Running a local authoritative copy of the IANA root zone in parallel
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 {{RFC8806}} described an implementation mechanism where a copy of the
 IANA root zone could be run in an authoritative server running in
@@ -378,12 +408,18 @@ zone.
 
 ### Zone loaded and served by Recursive Resolvers
 
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
+
 Recursive resolvers may load authoritative zones to be used when constructing
 query responses to clients, for example to serve the {{Locally-Served}} zones.
 This approach is taken by the BIND 9 Mirror Zones {{BIND-MIRROR}} feature, and
 the zone is updated using normal secondary zone update processing.
 
 # LocalRoot enabled resolver requirements {#requirements}
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 The following requirements are to be followed when creating and/or
 deploying a LocalRoot implementation:
@@ -430,6 +466,9 @@ deploying a LocalRoot implementation:
 
 
 # Security Considerations
+
+**NOTE: This document was adopted by DNSOP, and the repo has moved to
+[https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot](https://github.com/ietf-wg-dnsop/draft-ietf-dnsop-localroot)**
 
 There are areas of potential concern that are mitigated to some extent
 by using this mechanism.
